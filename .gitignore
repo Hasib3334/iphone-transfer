@@ -1,0 +1,15 @@
+# Ignore transferred files so personal media is never committed
+Received/*
+!Received/.gitkeep
+Send/*
+!Send/.gitkeep
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
